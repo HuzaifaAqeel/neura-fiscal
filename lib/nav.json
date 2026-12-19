@@ -1,0 +1,428 @@
+[
+  {
+    "label": "Services",
+    "groups": [
+      {
+        "label": "Accounting and bookkeeping",
+        "items": [
+          {
+            "route": "/services/accounting-and-bookkeeping-overview",
+            "title": "Close the month with figures you can trace."
+          },
+          {
+            "route": "/services/monthly-bookkeeping",
+            "title": "Monthly bookkeeping"
+          },
+          {
+            "route": "/services/catch-up-and-clean-up",
+            "title": "Catch-up and clean-up"
+          },
+          {
+            "route": "/services/accounts-payable",
+            "title": "Accounts payable"
+          },
+          {
+            "route": "/services/accounts-receivable",
+            "title": "Accounts receivable"
+          },
+          {
+            "route": "/services/bank-and-card-reconciliation",
+            "title": "Bank and card reconciliation"
+          },
+          {
+            "route": "/services/payroll-accounting",
+            "title": "Payroll accounting"
+          },
+          {
+            "route": "/services/inventory-accounting",
+            "title": "Inventory accounting"
+          },
+          {
+            "route": "/services/fixed-asset-accounting",
+            "title": "Fixed asset accounting"
+          },
+          {
+            "route": "/services/group-accounting",
+            "title": "Group accounting"
+          },
+          {
+            "route": "/services/accounting-systems-and-migration",
+            "title": "Accounting systems and migration"
+          }
+        ]
+      },
+      {
+        "label": "Outsourced finance department",
+        "items": [
+          {
+            "route": "/services/outsourced-finance-department-overview",
+            "title": "Put one team in charge of the handovers."
+          },
+          {
+            "route": "/services/outsourced-finance-department",
+            "title": "Outsourced finance department"
+          },
+          {
+            "route": "/services/financial-controller",
+            "title": "Financial controller"
+          },
+          {
+            "route": "/services/month-end-and-year-end-close",
+            "title": "Month-end and year-end close"
+          },
+          {
+            "route": "/services/finance-operations",
+            "title": "Finance operations"
+          },
+          {
+            "route": "/services/finance-transformation",
+            "title": "Finance transformation"
+          }
+        ]
+      },
+      {
+        "label": "Financial advisory and FP&A",
+        "items": [
+          {
+            "route": "/services/financial-advisory-and-fp-and-a-overview",
+            "title": "Know what you can say yes to."
+          },
+          {
+            "route": "/services/fractional-cfo",
+            "title": "Fractional CFO"
+          },
+          {
+            "route": "/services/budgeting-and-forecasting",
+            "title": "Budgeting and forecasting"
+          },
+          {
+            "route": "/services/cash-flow-management",
+            "title": "Cash flow management"
+          },
+          {
+            "route": "/services/financial-modelling",
+            "title": "Financial modelling"
+          },
+          {
+            "route": "/services/profitability-and-unit-economics",
+            "title": "Profitability and unit economics"
+          },
+          {
+            "route": "/services/working-capital-management",
+            "title": "Working capital management"
+          },
+          {
+            "route": "/services/management-reporting",
+            "title": "Management reporting"
+          },
+          {
+            "route": "/services/investor-reporting",
+            "title": "Investor reporting"
+          },
+          {
+            "route": "/services/valuation-and-financial-diligence",
+            "title": "Valuation and financial diligence"
+          }
+        ]
+      },
+      {
+        "label": "Tax and compliance",
+        "items": [
+          {
+            "route": "/services/tax-and-compliance-overview",
+            "title": "Organise the records behind your filings."
+          },
+          {
+            "route": "/services/us-tax-records",
+            "title": "US tax records"
+          },
+          {
+            "route": "/services/uk-tax-records",
+            "title": "UK tax records"
+          },
+          {
+            "route": "/services/canadian-tax-records",
+            "title": "Canadian tax records"
+          },
+          {
+            "route": "/services/australian-tax-records",
+            "title": "Australian tax records"
+          }
+        ]
+      },
+      {
+        "label": "Audit readiness and reporting",
+        "items": [
+          {
+            "route": "/services/audit-readiness-and-reporting-overview",
+            "title": "Give the reviewer a clear trail."
+          },
+          {
+            "route": "/services/audit-readiness",
+            "title": "Audit readiness"
+          },
+          {
+            "route": "/services/financial-statements",
+            "title": "Financial statements"
+          },
+          {
+            "route": "/services/controls-and-accounting-policies",
+            "title": "Controls and accounting policies"
+          },
+          {
+            "route": "/services/grant-and-donor-reporting",
+            "title": "Grant and donor reporting"
+          }
+        ]
+      },
+      {
+        "label": "Market research and business intelligence",
+        "items": [
+          {
+            "route": "/services/market-research-and-business-intelligence-overview",
+            "title": "Decide what to test next."
+          },
+          {
+            "route": "/services/market-sizing-and-segmentation",
+            "title": "Market sizing and segmentation"
+          },
+          {
+            "route": "/services/competitor-and-pricing-intelligence",
+            "title": "Competitor and pricing intelligence"
+          },
+          {
+            "route": "/services/market-entry-research",
+            "title": "Market entry research"
+          },
+          {
+            "route": "/services/customer-research",
+            "title": "Customer research"
+          },
+          {
+            "route": "/services/industry-benchmarking",
+            "title": "Industry benchmarking"
+          },
+          {
+            "route": "/services/company-and-diligence-research",
+            "title": "Company and diligence research"
+          },
+          {
+            "route": "/services/executive-intelligence-briefs",
+            "title": "Executive intelligence briefs"
+          },
+          {
+            "route": "/services/business-intelligence-dashboards",
+            "title": "Business intelligence dashboards"
+          }
+        ]
+      },
+      {
+        "label": "AI automation and workflow engineering",
+        "items": [
+          {
+            "route": "/services/ai-automation-and-workflow-engineering-overview",
+            "title": "Automate the work you can explain."
+          },
+          {
+            "route": "/services/automation-audit",
+            "title": "Automation audit"
+          },
+          {
+            "route": "/services/custom-ai-agents",
+            "title": "Custom AI agents"
+          },
+          {
+            "route": "/services/customer-support-chatbots",
+            "title": "Customer support chatbots"
+          },
+          {
+            "route": "/services/voice-ai-and-scheduling",
+            "title": "Voice AI and scheduling"
+          },
+          {
+            "route": "/services/crm-and-sales-automation",
+            "title": "CRM and sales automation"
+          },
+          {
+            "route": "/services/document-processing",
+            "title": "Document processing"
+          },
+          {
+            "route": "/services/finance-automation",
+            "title": "Finance automation"
+          },
+          {
+            "route": "/services/reporting-automation",
+            "title": "Reporting automation"
+          },
+          {
+            "route": "/services/knowledge-assistants",
+            "title": "Knowledge assistants"
+          },
+          {
+            "route": "/services/research-automation",
+            "title": "Research automation"
+          },
+          {
+            "route": "/services/api-and-database-integration",
+            "title": "API and database integration"
+          },
+          {
+            "route": "/services/workflow-engineering",
+            "title": "Workflow engineering"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "Industries",
+    "items": [
+      {
+        "route": "/industries/startups",
+        "title": "Startups"
+      },
+      {
+        "route": "/industries/saas",
+        "title": "SaaS"
+      },
+      {
+        "route": "/industries/technology",
+        "title": "Technology"
+      },
+      {
+        "route": "/industries/e-commerce",
+        "title": "E-commerce"
+      },
+      {
+        "route": "/industries/retail",
+        "title": "Retail"
+      },
+      {
+        "route": "/industries/professional-services",
+        "title": "Professional services"
+      },
+      {
+        "route": "/industries/real-estate",
+        "title": "Real estate"
+      },
+      {
+        "route": "/industries/construction",
+        "title": "Construction"
+      },
+      {
+        "route": "/industries/nonprofits-and-ngos",
+        "title": "Nonprofits and NGOs"
+      },
+      {
+        "route": "/industries/manufacturing",
+        "title": "Manufacturing"
+      },
+      {
+        "route": "/industries/healthcare",
+        "title": "Healthcare"
+      },
+      {
+        "route": "/industries/marketing-and-creative-agencies",
+        "title": "Marketing and creative agencies"
+      },
+      {
+        "route": "/industries/hospitality",
+        "title": "Hospitality"
+      },
+      {
+        "route": "/industries/financial-services",
+        "title": "Financial services"
+      },
+      {
+        "route": "/industries/freelancers",
+        "title": "Freelancers"
+      },
+      {
+        "route": "/industries/consultants",
+        "title": "Consultants"
+      },
+      {
+        "route": "/industries/home-services",
+        "title": "Home services"
+      },
+      {
+        "route": "/industries/logistics",
+        "title": "Logistics"
+      }
+    ]
+  },
+  {
+    "label": "Global",
+    "items": [
+      {
+        "route": "/global/united-states",
+        "title": "Finance support for US businesses"
+      },
+      {
+        "route": "/global/united-kingdom",
+        "title": "Finance support for UK businesses"
+      },
+      {
+        "route": "/global/canada",
+        "title": "Finance support for Canadian businesses"
+      },
+      {
+        "route": "/global/australia",
+        "title": "Finance support for Australian businesses"
+      }
+    ]
+  },
+  {
+    "label": "Company",
+    "items": [
+      {
+        "route": "/about",
+        "title": "The thinking behind the numbers."
+      },
+      {
+        "route": "/how-we-work",
+        "title": "Know who owns the next step."
+      },
+      {
+        "route": "/technology",
+        "title": "Human judgment. Machine intelligence."
+      },
+      {
+        "route": "/security",
+        "title": "Agree the boundaries before sharing records."
+      },
+      {
+        "route": "/referrals",
+        "title": "Introduce a business with permission."
+      },
+      {
+        "route": "/compare",
+        "title": "Who should run your finance function?"
+      }
+    ]
+  },
+  {
+    "label": "Resources",
+    "items": [
+      {
+        "route": "/resources",
+        "title": "Put your assumptions to work."
+      },
+      {
+        "route": "/insights",
+        "title": "Notes for the next decision."
+      }
+    ]
+  },
+  {
+    "label": "Pricing",
+    "route": "/pricing",
+    "title": "Choose the work you need."
+  },
+  {
+    "label": "Contact",
+    "route": "/contact",
+    "title": "What would you like to work on?"
+  }
+]

@@ -1,0 +1,695 @@
+[
+ {
+  "route": "/services/accounting-and-bookkeeping-overview",
+  "title": "Close the month with figures you can trace.",
+  "label": "Accounting and bookkeeping",
+  "description": "Choose a recurring close or a defined repair. We separate what has been checked from what still needs your input.",
+  "kind": "practice-overview"
+ },
+ {
+  "route": "/services/monthly-bookkeeping",
+  "title": "Monthly bookkeeping",
+  "label": "Monthly bookkeeping",
+  "description": "Know which figures you can use at month end.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/catch-up-and-clean-up",
+  "title": "Catch-up and clean-up",
+  "label": "Catch-up and clean-up",
+  "description": "Draw a line under overdue periods.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/accounts-payable",
+  "title": "Accounts payable",
+  "label": "Accounts payable",
+  "description": "See what is due before releasing cash.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/accounts-receivable",
+  "title": "Accounts receivable",
+  "label": "Accounts receivable",
+  "description": "Distinguish open balances from receipts waiting to be matched.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/bank-and-card-reconciliation",
+  "title": "Bank and card reconciliation",
+  "label": "Bank and card reconciliation",
+  "description": "Find the difference between posted cash and actual cash.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/payroll-accounting",
+  "title": "Payroll accounting",
+  "label": "Payroll accounting",
+  "description": "See how gross pay reaches the ledger.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/inventory-accounting",
+  "title": "Inventory accounting",
+  "label": "Inventory accounting",
+  "description": "Separate stock on hand from the cost of sales.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/fixed-asset-accounting",
+  "title": "Fixed asset accounting",
+  "label": "Fixed asset accounting",
+  "description": "Keep purchases, disposals and depreciation in step.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/group-accounting",
+  "title": "Group accounting",
+  "label": "Group accounting",
+  "description": "See the group without counting internal sales twice.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/accounting-systems-and-migration",
+  "title": "Accounting systems and migration",
+  "label": "Accounting systems and migration",
+  "description": "Change ledgers without losing history.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/outsourced-finance-department-overview",
+  "title": "Put one team in charge of the handovers.",
+  "label": "Outsourced finance department",
+  "description": "Keep authority over payments and decisions. Give us an agreed part of your finance calendar, from day-to-day tasks to the board pack.",
+  "kind": "practice-overview"
+ },
+ {
+  "route": "/services/outsourced-finance-department",
+  "title": "Outsourced finance department",
+  "label": "Outsourced finance department",
+  "description": "Give every finance task a clear owner.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/financial-controller",
+  "title": "Financial controller",
+  "label": "Financial controller",
+  "description": "Add a second line of review to your close.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/month-end-and-year-end-close",
+  "title": "Month-end and year-end close",
+  "label": "Month-end and year-end close",
+  "description": "Replace the last-minute chase with an agreed timetable.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/finance-operations",
+  "title": "Finance operations",
+  "label": "Finance operations",
+  "description": "Make recurring transactions easier to supervise.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/finance-transformation",
+  "title": "Finance transformation",
+  "label": "Finance transformation",
+  "description": "Rebuild the parts of finance that slow decisions.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/financial-advisory-and-fp-and-a-overview",
+  "title": "Know what you can say yes to.",
+  "label": "Financial advisory and FP&A",
+  "description": "Bring a decision and a deadline. We connect the latest actuals to the assumptions that matter and show where the answer changes.",
+  "kind": "practice-overview"
+ },
+ {
+  "route": "/services/fractional-cfo",
+  "title": "Fractional CFO",
+  "label": "Fractional CFO",
+  "description": "Bring the next decision to a finance meeting.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/budgeting-and-forecasting",
+  "title": "Budgeting and forecasting",
+  "label": "Budgeting and forecasting",
+  "description": "Explain why the plan moved.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/cash-flow-management",
+  "title": "Cash flow management",
+  "label": "Cash flow management",
+  "description": "See the week your cash buffer comes under pressure.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/financial-modelling",
+  "title": "Financial modelling",
+  "label": "Financial modelling",
+  "description": "Test a hire, expansion or price change before committing.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/profitability-and-unit-economics",
+  "title": "Profitability and unit economics",
+  "label": "Profitability and unit economics",
+  "description": "Find where growth stops paying for itself.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/working-capital-management",
+  "title": "Working capital management",
+  "label": "Working capital management",
+  "description": "Identify cash tied up in operations.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/management-reporting",
+  "title": "Management reporting",
+  "label": "Management reporting",
+  "description": "Read the month through the decisions it changes.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/investor-reporting",
+  "title": "Investor reporting",
+  "label": "Investor reporting",
+  "description": "Make the board pack agree with the books.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/valuation-and-financial-diligence",
+  "title": "Valuation and financial diligence",
+  "label": "Valuation and financial diligence",
+  "description": "Know what would change the range.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/tax-and-compliance-overview",
+  "title": "Organise the records behind your filings.",
+  "label": "Tax and compliance",
+  "description": "Identify who is authorised to prepare, submit and represent you. We agree the permitted record work separately for each country.",
+  "kind": "practice-overview"
+ },
+ {
+  "route": "/services/us-tax-records",
+  "title": "US tax records",
+  "label": "US tax records",
+  "description": "Prepare a clean federal and state handover.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/uk-tax-records",
+  "title": "UK tax records",
+  "label": "UK tax records",
+  "description": "Connect the accounts to the filing calendar.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/canadian-tax-records",
+  "title": "Canadian tax records",
+  "label": "Canadian tax records",
+  "description": "Keep corporate and indirect tax evidence distinct.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/australian-tax-records",
+  "title": "Australian tax records",
+  "label": "Australian tax records",
+  "description": "Identify what needs a registered agent before work starts.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/audit-readiness-and-reporting-overview",
+  "title": "Give the reviewer a clear trail.",
+  "label": "Audit readiness and reporting",
+  "description": "Prepare schedules and supporting records while management owns the statements and your independent auditor owns the opinion.",
+  "kind": "practice-overview"
+ },
+ {
+  "route": "/services/audit-readiness",
+  "title": "Audit readiness",
+  "label": "Audit readiness",
+  "description": "Give each audit request a traceable answer.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/financial-statements",
+  "title": "Financial statements",
+  "label": "Financial statements",
+  "description": "Trace each note back to an approved balance.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/controls-and-accounting-policies",
+  "title": "Controls and accounting policies",
+  "label": "Controls and accounting policies",
+  "description": "Document the decisions behind repeated entries.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/grant-and-donor-reporting",
+  "title": "Grant and donor reporting",
+  "label": "Grant and donor reporting",
+  "description": "Show how restricted funding was used.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/market-research-and-business-intelligence-overview",
+  "title": "Decide what to test next.",
+  "label": "Market research and business intelligence",
+  "description": "Commission one investigation or a recurring watchlist. You get the evidence, its limitations and a practical way to test the conclusion.",
+  "kind": "practice-overview"
+ },
+ {
+  "route": "/services/market-sizing-and-segmentation",
+  "title": "Market sizing and segmentation",
+  "label": "Market sizing and segmentation",
+  "description": "Estimate the reachable market before committing a budget.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/competitor-and-pricing-intelligence",
+  "title": "Competitor and pricing intelligence",
+  "label": "Competitor and pricing intelligence",
+  "description": "Compare what customers actually get for the price.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/market-entry-research",
+  "title": "Market entry research",
+  "label": "Market entry research",
+  "description": "Decide which market deserves a pilot.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/customer-research",
+  "title": "Customer research",
+  "label": "Customer research",
+  "description": "Understand why buyers choose one offer over another.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/industry-benchmarking",
+  "title": "Industry benchmarking",
+  "label": "Industry benchmarking",
+  "description": "Find peers that make a comparison meaningful.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/company-and-diligence-research",
+  "title": "Company and diligence research",
+  "label": "Company and diligence research",
+  "description": "See which claims still need evidence.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/executive-intelligence-briefs",
+  "title": "Executive intelligence briefs",
+  "label": "Executive intelligence briefs",
+  "description": "Track changes that could alter your plan.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/business-intelligence-dashboards",
+  "title": "Business intelligence dashboards",
+  "label": "Business intelligence dashboards",
+  "description": "Connect market signals with internal performance.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/ai-automation-and-workflow-engineering-overview",
+  "title": "Automate the work you can explain.",
+  "label": "AI automation and workflow engineering",
+  "description": "Pick one process. We map the rules, prototype with safe data and show how staff can stop or recover a run. Buy this independently of accounting.",
+  "kind": "practice-overview"
+ },
+ {
+  "route": "/services/automation-audit",
+  "title": "Automation audit",
+  "label": "Automation audit",
+  "description": "Choose one process worth automating.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/custom-ai-agents",
+  "title": "Custom AI agents",
+  "label": "Custom AI agents",
+  "description": "Give an agent a bounded task and a clear stop point.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/customer-support-chatbots",
+  "title": "Customer support chatbots",
+  "label": "Customer support chatbots",
+  "description": "Answer routine questions with approved information.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/voice-ai-and-scheduling",
+  "title": "Voice AI and scheduling",
+  "label": "Voice AI and scheduling",
+  "description": "Turn a call into a confirmed appointment.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/crm-and-sales-automation",
+  "title": "CRM and sales automation",
+  "label": "CRM and sales automation",
+  "description": "Keep the next sales action attached to the right record.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/document-processing",
+  "title": "Document processing",
+  "label": "Document processing",
+  "description": "Turn incoming documents into reviewable records.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/finance-automation",
+  "title": "Finance automation",
+  "label": "Finance automation",
+  "description": "Move transactions through checks before posting.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/reporting-automation",
+  "title": "Reporting automation",
+  "label": "Reporting automation",
+  "description": "Refresh a report without publishing stale figures.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/knowledge-assistants",
+  "title": "Knowledge assistants",
+  "label": "Knowledge assistants",
+  "description": "Let staff find the approved answer and its source.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/research-automation",
+  "title": "Research automation",
+  "label": "Research automation",
+  "description": "Follow changes across a defined set of sources.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/api-and-database-integration",
+  "title": "API and database integration",
+  "label": "API and database integration",
+  "description": "Keep two systems aligned when records change.",
+  "kind": "service"
+ },
+ {
+  "route": "/services/workflow-engineering",
+  "title": "Workflow engineering",
+  "label": "Workflow engineering",
+  "description": "Build a workflow your team can maintain.",
+  "kind": "service"
+ },
+ {
+  "route": "/industries/startups",
+  "title": "Startups",
+  "label": "Startups",
+  "description": "Can you fund the next hire before the next round?",
+  "kind": "industry"
+ },
+ {
+  "route": "/industries/saas",
+  "title": "SaaS",
+  "label": "SaaS",
+  "description": "What sits between recurring revenue and reported revenue?",
+  "kind": "industry"
+ },
+ {
+  "route": "/industries/technology",
+  "title": "Technology",
+  "label": "Technology",
+  "description": "Which development work is consuming cash?",
+  "kind": "industry"
+ },
+ {
+  "route": "/industries/e-commerce",
+  "title": "E-commerce",
+  "label": "E-commerce",
+  "description": "Which channels still earn a margin after returns?",
+  "kind": "industry"
+ },
+ {
+  "route": "/industries/retail",
+  "title": "Retail",
+  "label": "Retail",
+  "description": "Is stock moving fast enough to fund the next order?",
+  "kind": "industry"
+ },
+ {
+  "route": "/industries/professional-services",
+  "title": "Professional services",
+  "label": "Professional services",
+  "description": "Which assignments absorb unbilled time?",
+  "kind": "industry"
+ },
+ {
+  "route": "/industries/real-estate",
+  "title": "Real estate",
+  "label": "Real estate",
+  "description": "Which property can absorb a major repair?",
+  "kind": "industry"
+ },
+ {
+  "route": "/industries/construction",
+  "title": "Construction",
+  "label": "Construction",
+  "description": "Is a job losing margin before the next claim?",
+  "kind": "industry"
+ },
+ {
+  "route": "/industries/nonprofits-and-ngos",
+  "title": "Nonprofits and NGOs",
+  "label": "Nonprofits and NGOs",
+  "description": "How much of the bank balance is available for general use?",
+  "kind": "industry"
+ },
+ {
+  "route": "/industries/manufacturing",
+  "title": "Manufacturing",
+  "label": "Manufacturing",
+  "description": "Where does actual cost depart from the bill of materials?",
+  "kind": "industry"
+ },
+ {
+  "route": "/industries/healthcare",
+  "title": "Healthcare",
+  "label": "Healthcare",
+  "description": "How much activity turns into collected income?",
+  "kind": "industry"
+ },
+ {
+  "route": "/industries/marketing-and-creative-agencies",
+  "title": "Marketing and creative agencies",
+  "label": "Marketing and creative agencies",
+  "description": "Where did the retainer margin go?",
+  "kind": "industry"
+ },
+ {
+  "route": "/industries/hospitality",
+  "title": "Hospitality",
+  "label": "Hospitality",
+  "description": "How much does a busy shift contribute?",
+  "kind": "industry"
+ },
+ {
+  "route": "/industries/financial-services",
+  "title": "Financial services",
+  "label": "Financial services",
+  "description": "Can management trace a fee to its mandate?",
+  "kind": "industry"
+ },
+ {
+  "route": "/industries/freelancers",
+  "title": "Freelancers",
+  "label": "Freelancers",
+  "description": "How much can you draw between projects?",
+  "kind": "industry"
+ },
+ {
+  "route": "/industries/consultants",
+  "title": "Consultants",
+  "label": "Consultants",
+  "description": "Should the next contract be fixed fee?",
+  "kind": "industry"
+ },
+ {
+  "route": "/industries/home-services",
+  "title": "Home services",
+  "label": "Home services",
+  "description": "Which jobs justify the next van?",
+  "kind": "industry"
+ },
+ {
+  "route": "/industries/logistics",
+  "title": "Logistics",
+  "label": "Logistics",
+  "description": "Which routes cover the empty return journey?",
+  "kind": "industry"
+ },
+ {
+  "route": "/global/united-states",
+  "title": "Finance support for US businesses",
+  "label": "United States",
+  "description": "Keep the federal file separate from the state picture.",
+  "kind": "market"
+ },
+ {
+  "route": "/global/united-kingdom",
+  "title": "Finance support for UK businesses",
+  "label": "United Kingdom",
+  "description": "Connect statutory accounts, tax records and management reporting.",
+  "kind": "market"
+ },
+ {
+  "route": "/global/canada",
+  "title": "Finance support for Canadian businesses",
+  "label": "Canada",
+  "description": "Give each programme account its own reconciliation.",
+  "kind": "market"
+ },
+ {
+  "route": "/global/australia",
+  "title": "Finance support for Australian businesses",
+  "label": "Australia",
+  "description": "Settle the responsibility for BAS work before processing.",
+  "kind": "market"
+ },
+ {
+  "route": "/",
+  "title": "Finance connected.",
+  "label": "Home",
+  "description": "Accounting, financial planning and market research for growing businesses. Bring us one decision or give us a part of your finance department to run.",
+  "kind": "home"
+ },
+ {
+  "route": "/about",
+  "title": "The thinking behind the numbers.",
+  "label": "About",
+  "description": "Neura Fiscal is a virtual finance, research and automation consultancy for small and medium-sized businesses.",
+  "kind": "core"
+ },
+ {
+  "route": "/how-we-work",
+  "title": "Know who owns the next step.",
+  "label": "How we work",
+  "description": "From the first call to the first report, each handover has a purpose.",
+  "kind": "core"
+ },
+ {
+  "route": "/technology",
+  "title": "Human judgment. Machine intelligence.",
+  "label": "Technology",
+  "description": "Start with the systems that hold your records.",
+  "kind": "core"
+ },
+ {
+  "route": "/pricing",
+  "title": "Choose the work you need.",
+  "label": "Pricing",
+  "description": "Start with a free consultation. Receive a written fee and scope before work begins.",
+  "kind": "core"
+ },
+ {
+  "route": "/compare",
+  "title": "Who should run your finance function?",
+  "label": "Compare your options",
+  "description": "Choose by the decisions you need covered and the time you can give to oversight.",
+  "kind": "core"
+ },
+ {
+  "route": "/referrals",
+  "title": "Introduce a business with permission.",
+  "label": "Referrals",
+  "description": "Know a founder who would value a clearer monthly report, a market brief or a better workflow?",
+  "kind": "core"
+ },
+ {
+  "route": "/security",
+  "title": "Agree the boundaries before sharing records.",
+  "label": "Security",
+  "description": "Use the first conversation to discuss the type of information involved.",
+  "kind": "core"
+ },
+ {
+  "route": "/contact",
+  "title": "What would you like to work on?",
+  "label": "Contact",
+  "description": "Choose a service or tell us the decision you are working towards.",
+  "kind": "core"
+ },
+ {
+  "route": "/services",
+  "title": "Where would you like to start?",
+  "label": "Services",
+  "description": "Choose an ongoing finance function, a one-off brief or a workflow build.",
+  "kind": "index"
+ },
+ {
+  "route": "/industries",
+  "title": "Finance built around the way you earn.",
+  "label": "Industries",
+  "description": "From subscription renewals to project costs, the right measure depends on your business model.",
+  "kind": "index"
+ },
+ {
+  "route": "/global",
+  "title": "Where does your business operate?",
+  "label": "Global",
+  "description": "Choose the market where your entity reports.",
+  "kind": "index"
+ },
+ {
+  "route": "/resources",
+  "title": "Put your assumptions to work.",
+  "label": "Resources",
+  "description": "Try a calculation, open a sample or take a checklist to your next review.",
+  "kind": "index"
+ },
+ {
+  "route": "/insights",
+  "title": "Notes for the next decision.",
+  "label": "Insights",
+  "description": "Practical guides to cash, margins, research and automation.",
+  "kind": "index"
+ },
+ {
+  "route": "/insights/a-profitable-month-can-still-use-cash",
+  "title": "A profitable month can still use cash",
+  "label": "A profitable month can still use cash",
+  "description": "Start with operating profit and trace the movement into cash.",
+  "kind": "guide"
+ },
+ {
+  "route": "/insights/pricing-a-change-in-project-scope",
+  "title": "Pricing a change in project scope",
+  "label": "Pricing a change in project scope",
+  "description": "Calculate the fee needed to preserve a margin before agreeing extra work.",
+  "kind": "guide"
+ },
+ {
+  "route": "/insights/a-fairer-competitor-price-comparison",
+  "title": "A fairer competitor price comparison",
+  "label": "A fairer competitor price comparison",
+  "description": "Compare what the same buyer would pay over the same term.",
+  "kind": "guide"
+ },
+ {
+  "route": "/insights/test-the-second-run-first",
+  "title": "Test the second run first",
+  "label": "Test the second run first",
+  "description": "A demonstration can succeed while the next retry creates a duplicate.",
+  "kind": "guide"
+ }
+]
