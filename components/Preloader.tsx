@@ -1,13 +1,14 @@
 "use client";
 /**
- * First visit per tab only. Hard ceiling 950ms, pointer-events:none from the
- * first frame, skipped by any input and by reduced motion. It decorates the
- * load; it never gates it.
+ * White screen, one short black sentence dead center. The words spread
+ * apart until the sentence spans almost the full width, then the black
+ * hero is there. First visit per tab, hard ceiling 1.5s, any input skips,
+ * reduced motion never sees it. It decorates the load; it never gates it.
  */
 import { useEffect, useState } from "react";
 
 export default function Preloader() {
-  const [phase, setPhase] = useState<"off" | "on" | "leaving">("off");
+  const [phase, setPhase] = useState<"off" | "on" | "spread" | "leaving">("off");
 
   useEffect(() => {
     let seen = true;
@@ -23,28 +24,28 @@ export default function Preloader() {
       if (done) return;
       done = true;
       setPhase("leaving");
-      window.setTimeout(() => setPhase("off"), 280);
+      window.setTimeout(() => setPhase("off"), 320);
     };
-    const fade = window.setTimeout(finish, 670);
-    const hard = window.setTimeout(() => { done = true; setPhase("off"); }, 950);
-    const skip = () => finish();
+    const timers = [
+      window.setTimeout(() => setPhase((p) => (p === "on" ? "spread" : p)), 160),
+      window.setTimeout(finish, 1150),
+      window.setTimeout(() => { done = true; setPhase("off"); }, 1500),
+    ];
     const events: (keyof WindowEventMap)[] = ["pointerdown", "keydown", "wheel", "touchstart"];
-    events.forEach((e) => window.addEventListener(e, skip, { passive: true, once: true }));
+    events.forEach((e) => window.addEventListener(e, finish, { passive: true, once: true }));
     return () => {
-      window.clearTimeout(fade); window.clearTimeout(hard);
-      events.forEach((e) => window.removeEventListener(e, skip));
+      timers.forEach(clearTimeout);
+      events.forEach((e) => window.removeEventListener(e, finish));
     };
   }, []);
 
   if (phase === "off") return null;
   return (
     <div className={`preloader${phase === "leaving" ? " is-leaving" : ""}`} aria-hidden="true">
-      <div className="preloader__inner">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className="preloader__mark" src="/brand/Symbol-Reverse.svg" alt="" width={118} height={118} />
-        <span className="preloader__line"><i /></span>
-        <p className="preloader__word">Finance connected<em>.</em></p>
-      </div>
+      <p className={`preloader__sentence${phase !== "on" ? " is-spread" : ""}`}>
+        <span>Finance</span>
+        <span>connected.</span>
+      </p>
     </div>
   );
 }

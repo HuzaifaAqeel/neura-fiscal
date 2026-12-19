@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
-import { Inter, Manrope } from "next/font/google";
+import { IBM_Plex_Mono, Inter_Tight } from "next/font/google";
 import type { ReactNode } from "react";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import Preloader from "@/components/Preloader";
 import "./globals.css";
 
-const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", display: "swap" });
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
+const sans = Inter_Tight({ subsets: ["latin"], variable: "--font-sans", display: "swap", weight: ["400","500","600","700"] });
+const mono = IBM_Plex_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap", weight: ["400","500"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://neurafiscal.com"),
@@ -25,8 +25,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" className={`${manrope.variable} ${inter.variable}`}>
-      <body>
+    <html lang="en" className={`${sans.variable} ${mono.variable}`}>
+      <body data-design="nf-v2">
         <a className="skip-link" href="#main">Skip to content</a>
         <Preloader />
         <Header />

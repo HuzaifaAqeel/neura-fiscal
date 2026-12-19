@@ -324,7 +324,7 @@ function CorePage({ page }: { page: Page }) {
       const note = page.intro[4];
       return (
         <>
-          <Section theme="ivory">
+          <Section theme="obsidian">
             <SectionHead
               eyebrow="Scopes, not price tags"
               title="Three scopes. A written fee before work begins."

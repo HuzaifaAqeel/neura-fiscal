@@ -95,13 +95,13 @@ export default function WorkflowScene({
         <path className={`workflow__branch${showException ? " is-on" : ""}`}
           d="M640 205 C640 275 700 300 792 300" />
         <circle cx={792} cy={300} r={showException ? 9 : 6}
-          fill="none" stroke="#EEC562" strokeWidth={2} opacity={showException ? 1 : 0.4} />
+          fill="none" stroke="#000" strokeWidth={2} opacity={showException ? 1 : 0.4} />
         <text className="workflow__node-label" x={812} y={305}>QUEUE</text>
         {NODES.map((n, i) => (
           <g key={stages[i].key}>
             <circle className={`workflow__node${i === active ? " is-active" : ""}`}
               cx={n.x} cy={n.y} r={i === 2 ? 17 : 13} />
-            <circle cx={n.x} cy={n.y} r={3.5} fill={i === active ? "#080E10" : "#EEC562"} />
+            <circle cx={n.x} cy={n.y} r={3.5} fill={i === active ? "#fff" : "#000"} />
             <text className="workflow__node-label" x={n.x} y={n.y - 30} textAnchor="middle">
               {stages[i].key.toUpperCase()}
             </text>

@@ -40,9 +40,16 @@ export default function Header() {
   const burger = useRef<HTMLButtonElement>(null);
   const drawerRef = useRef<HTMLDivElement>(null);
   const closeTimer = useRef<number>(0);
+  const scrolledRef = useRef(false);
+  scrolledRef.current = scrolled;
 
   useEffect(() => {
-    const on = () => setScrolled(window.scrollY > 24);
+    let last = window.scrollY;
+    const on = () => {
+      const y = window.scrollY;
+      setScrolled(y > 140 && y > last + 4 ? true : y < last - 4 || y <= 140 ? false : scrolledRef.current);
+      last = y;
+    };
     on();
     window.addEventListener("scroll", on, { passive: true });
     return () => window.removeEventListener("scroll", on);
@@ -95,7 +102,7 @@ export default function Header() {
       onClick={() => setPanel(panel === key ? null : key)}
       onMouseEnter={() => hover(key)}
     >
-      {label} <span className="site-nav__chev" aria-hidden="true">▾</span>
+      {label}
     </button>
   );
 
@@ -111,9 +118,10 @@ export default function Header() {
         <div className="site-header__bar">
           <a className="site-header__logo" href="/" aria-label="Neura Fiscal — home">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/brand/Reverse.svg" alt="Neura Fiscal" width={176} height={41} />
+            <img src="/brand/Reverse.svg" alt="Neura Fiscal" width={150} height={35} />
           </a>
 
+          <div className="nav-pill">
           <nav className="site-nav" aria-label="Primary">
             <span className="site-nav__item">{trigger("services", "Services")}</span>
             <span className="site-nav__item">{trigger("industries", "Industries")}</span>
@@ -123,15 +131,17 @@ export default function Header() {
             <a className="site-nav__link" href="/pricing" onMouseEnter={() => hover(null)}>Pricing</a>
           </nav>
 
-          <a className="btn btn--gold btn--sm site-header__cta" href="/contact">
-            Book a consultation <span className="btn__arrow" aria-hidden="true">→</span>
+          <a className="nav-cta" href="/contact">
+            <span className="nav-cta__label">Book a consultation</span>
+            <span className="nav-cta__plus" aria-hidden="true">+</span>
           </a>
+          </div>
           <button
             ref={burger} type="button" className="site-header__burger"
             aria-expanded={drawer} aria-controls="site-drawer"
             aria-label={drawer ? "Close menu" : "Open menu"}
             onClick={() => setDrawer(!drawer)}
-          ><i /><i /></button>
+          ><span aria-hidden="true">{drawer ? "×" : "+"}</span></button>
         </div>
 
         {panel === "services" && (
@@ -228,7 +238,7 @@ export default function Header() {
             <div className="drawer__group"><a className="drawer__toggle" href="/pricing">Pricing</a></div>
           </nav>
           <div className="drawer__foot">
-            <a className="btn btn--gold btn--lg" href="/contact">Book a free consultation →</a>
+            <a className="btn btn--gold btn--lg" href="/contact">Book a free consultation</a>
             <p className="caption">Finance connected. Human judgment. Machine intelligence.</p>
           </div>
         </div>

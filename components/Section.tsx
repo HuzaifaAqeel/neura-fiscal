@@ -42,7 +42,7 @@ export function CtaBand({
   label?: string; secondary?: { href: string; label: string };
 }) {
   return (
-    <Section theme="petrol" className="cta-band">
+    <Section theme="obsidian" className="cta-band">
       <Reveal className="cta-band__grid">
         <div className="stack stack--lg">
           <p className="eyebrow">{eyebrow}</p>
@@ -59,5 +59,15 @@ export function CtaBand({
         </div>
       </Reveal>
     </Section>
+  );
+}
+
+/** Split plus-tile button: the white tile expands behind the label on hover. */
+export function PlusBtn({ href, label, dark = false }: { href: string; label: string; dark?: boolean }) {
+  return (
+    <a className={`plus-btn${dark ? " plus-btn--dark" : ""}`} href={href}>
+      <span className="plus-btn__tile" aria-hidden="true">+</span>
+      <span className="plus-btn__label">{label}</span>
+    </a>
   );
 }

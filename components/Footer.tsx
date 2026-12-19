@@ -14,7 +14,7 @@ const COLS: { title: string; links: NavLink[] }[] = [
   { title: "Markets", links: [...MARKETS, { label: "How global work is scoped", href: "/global" }] },
 ];
 
-const WORD = "NEURA FISCAL";
+const WORD = "neura fiscal";
 
 export default function Footer() {
   const mark = useRef<HTMLParagraphElement>(null);
@@ -39,15 +39,12 @@ export default function Footer() {
           <div className="site-footer__brand">
             <a href="/" aria-label="Neura Fiscal — home">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/brand/Reverse.svg" alt="Neura Fiscal" width={210} height={48} />
+              <img src="/brand/Symbol-Black.svg" alt="Neura Fiscal" width={40} height={40} />
             </a>
             <p>
-              Accounting, financial planning and market research for growing
-              businesses. The thinking behind the numbers.
+              Finance connected.<br />The thinking behind the numbers.
             </p>
-            <a className="btn btn--gold" href="/contact" style={{ marginTop: 28 }}>
-              Book a free consultation <span className="btn__arrow" aria-hidden="true">→</span>
-            </a>
+
           </div>
 
           <nav className="site-footer__cols" aria-label="Footer">
@@ -78,7 +75,7 @@ export default function Footer() {
         {WORD.split("").map((ch, i) => (
           <span
             key={i}
-            className={`wordmark__ch${i === WORD.length - 1 ? " wordmark__ch--gold" : ""}`}
+            className={`wordmark__ch`}
             style={{ "--i": i } as CSSProperties}
           >
             {ch === " " ? "\u00A0" : ch}
